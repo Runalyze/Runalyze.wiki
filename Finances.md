@@ -19,6 +19,6 @@
 | May 2014  | 4 donations |  + 60,00 € | server          | - 16,00 € |
 | Jun 2014  | 2 donations |  + 40,00 € | server          | - 16,00 € |
 | Jul 2014  | 4 donations |  + 55,00 € | server          | - 16,00 € |
-| Aug 2014  | 5 donations |  + 80,00 € | server          | - 32,00 € |
+| Aug 2014  | 7 donations | + 115,00 € | server          | - 32,00 € |
 |           |             | ========== |                 | ========= |
 |           |             | 1.020,00 € |                 |  293,00 € |
