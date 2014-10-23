@@ -1,5 +1,5 @@
 ## Dokumentation
-* Die Dokumentation erfolgt nach phpDoc (​Beispiel)
+* Die Dokumentation erfolgt nach phpDoc (​[Beispiel](http://manual.phpdoc.org/HTMLSmartyConverter/HandS/phpDocumentor/tutorial_tags.param.pkg.html))
 * Alle Klassen/Funktionen/Klassen?-Variablen sollten einen entsprechenden Dokumentations-Block erhalten
 * Mithilfe der Dokumentation wird die Arbeit in bspw. Eclipse enorm erleichtert
 
