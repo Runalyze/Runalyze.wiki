@@ -1,13 +1,14 @@
 # Translations
 Some important words and their german/english translations:
-| German             | English          | Additional info (in german) |
-|--------------------|------------------|-----------------------------|
+
+|       German       |      English     | Additional info (in german) |
+|:------------------:|:----------------:|:---------------------------:|
 | Training           | activity         | einzelnes Training          |
 | Trainingsübersicht | training (log)   |                             |
 | Sportart(en)       | (activity) type  |                             |
 | Wettkampf          | race             | nicht competition           |
 | Trainingsplan      | training program | oder plan/schedule?         |
-| Herzfrequenz       | heart rate       |                             |
+| Herzfrequenz       | heart rate       | nicht pulse, kurz HR        |
 |                    |                  |                             |
 |                    |                  |                             |
 |                    |                  |                             |
@@ -16,6 +17,7 @@ Some important words and their german/english translations:
 |                    |                  |                             |
 |                    |                  |                             |
 |                    |                  |                             |
+
 # General information
 In the moment there are 4 functions which can be added to template etc.
 
