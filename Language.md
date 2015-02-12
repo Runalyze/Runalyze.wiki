@@ -1,4 +1,3 @@
-# Translations
 Some important words and their german/english translations:
 
 |       German       |          English          | Additional info (in german) |
@@ -27,7 +26,7 @@ Some important words and their german/english translations:
 | Höhenkorrektur     | elevation correction      |                                     |
 | Formular           | form                      |                                     |
 
-# General information
+### General information
 In the moment there are 4 functions which can be added to template etc.
 
 | | |
@@ -36,10 +35,11 @@ In the moment there are 4 functions which can be added to template etc.
 | _e($text)             | Echoes the translation for a textstring              |
 | _n($msg1, $msg2, $n)  | Returns singular/plural translation for a textstring |
 | _ne($msg1, $msg2, $n) |                                                      |
-# Plugins and tools
+
+### Plugins and tools
 Every plugin and tool needs it's own textdomain.
 Just add the following line to initPlugin():
 Language::addTextDomain('<textdomainname>', '<Directory to the Translationdir>');
 
-# External information
+### External information
 [Pontikis.net](​http://www.pontikis.net/blog/php-javascript-internationalization-gettext-poedit)
