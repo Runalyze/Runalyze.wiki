@@ -11,6 +11,7 @@
 | v1.3   | 20.07.2013 | r591 | 11.848 |    273 |   132 | 30,04% |    16 | 2,1mb |  4.684 |  1.305 |       - |         - |             - |      - |      - |
 | v1.4   | 23.08.2013 | r625 | 11.841 |    272 |   132 | 30,04% |    16 | 2,0mb |  5.093 |  1.388 |       - |         - |             - |      - |      - |
 | v1.5   | 01.01.2014 | r686 | 12.460 |    285 |   177 | 43,12% |    20 | 2,1mb |  6.351 |  1.807 |   844ms |        3.279ms | 1.245ms |  268ms |  951ms |
+| v2.0b  | 15.02.2015 |    - | 19.695 |    665 |   559 | 28,96% |    30 | 3,4mb |      ? |  3.809 |   727ms |        4.402ms | 5.351ms |  430ms |  968ms |
 
 
 ***
@@ -26,7 +27,7 @@ Benchmarks are done on the local computer of [laufhannes](https://github.com/lau
  * User: in our online version
  * Speed Benachmarks by XDebug, each the average of five calls
    * index.php
-   * !DataBrowser for 2012
+   * DataBrowser for 2012
    * Shape of 2012
    * Training view: Rodgau 2013
    * Import: Standard.tcx (only Upload)
