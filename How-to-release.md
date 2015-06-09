@@ -31,6 +31,7 @@
    * delete `/dev/`
    * delete `.editorconfig`, `.gitignore`, `.gitattributes`, `.travis.yml`
    * build language files (`php ./build/build.php translations`)
+   * install/update composer
    * Attention: look for `.htaccess`
    * Attention: delete `.DS_Store`-files if present
    * create zip
@@ -44,6 +45,7 @@ rm .gitignore
 rm .gitattributes
 rm .travis.yml
 php ./build/build.php translations
+composer install
 cd ..
 zip -r runalyze-vX.X.X.zip runalyze/
 tar -czvf runalyze-vX.X.X.tar.gz runalyze/
