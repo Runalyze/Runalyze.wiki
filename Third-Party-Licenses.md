@@ -23,4 +23,4 @@ derived products, or services resulting from the use of this data set._
   * [GarminCommunicator](http://www.garmindeveloper.com/web-device/garmin-communicator-plugin/license/): Apache License v2.0
     * _As long used as supported from the browsers_
   * [OpenWeatherMap](http://openweathermap.org/): CC BY-SA
-  * [ttbincnv](https://github.com/ryanbinns/ttwatch) 
+  * [ttbincnv](https://github.com/ryanbinns/ttwatch): MIT
