@@ -43,6 +43,7 @@ rm -r dev/
 rm .editorconfig
 rm .gitignore
 rm .gitattributes
+rm .scrutinizer.yml
 rm .travis.yml
 php ./build/build.php translations
 composer install
