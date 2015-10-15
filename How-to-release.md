@@ -48,6 +48,6 @@ rm .travis.yml
 php ./build/build.php translations
 composer install
 cd ..
-zip -r runalyze-vX.X.X.zip runalyze/
-tar -czvf runalyze-vX.X.X.tar.gz runalyze/
+zip -r runalyze.zip runalyze/ -x *.git*
+tar -vczf runalyze.tar.gz runalyze/* --exclude-vcs
 ```
