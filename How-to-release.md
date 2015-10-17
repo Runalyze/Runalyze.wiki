@@ -26,15 +26,7 @@
  * Has `RUNALYZE_VERSION` the correct number?
  * Are `readme.me` and `/inc/tpl/tpl.help.html` adapted?
  * Is the update-file prepared?
- * Checkout repository
-   * delete `/tests/`
-   * delete `/dev/`
-   * delete `.editorconfig`, `.gitignore`, `.gitattributes`, `.travis.yml`
-   * build language files (`php ./build/build.php translations`)
-   * install/update composer
-   * Attention: look for `.htaccess`
-   * Attention: delete `.DS_Store`-files if present
-   * create zip
+ * Checkout repository and run the following commands
 
 ```
 cd runalyze/
