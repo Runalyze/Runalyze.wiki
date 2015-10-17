@@ -39,7 +39,6 @@
 ```
 cd runalyze/
 rm -r tests/
-rm -r dev/
 rm .editorconfig
 rm .gitignore
 rm .gitattributes
