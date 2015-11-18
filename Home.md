@@ -1,8 +1,9 @@
 Runalyze is developed by runners for runners. Any kind of help is highly appreciated.
 
 ### Documentation
-You find the administration/installation documentation on [http://docs.runalyze.com](http://docs.runalyze.com)
-The user 
+Administration/installation documentation on [http://docs.runalyze.com](http://docs.runalyze.com)
+User documentation on [http://help.runalyze.com](http://help.runalyze.com)
+
 
 
 ### Current News
