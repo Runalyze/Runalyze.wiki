@@ -37,7 +37,7 @@ rm .gitattributes
 rm .scrutinizer.yml
 rm .travis.yml
 php ./build/build.php translations
-composer install
+composer install --prefer-dist
 cd ..
 zip -r runalyze.zip runalyze/ -x *.git*
 tar -vczf runalyze.tar.gz runalyze/* --exclude-vcs
