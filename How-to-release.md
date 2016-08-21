@@ -24,10 +24,10 @@
 ### Create zip-file
 
  * Has `RUNALYZE_VERSION` the correct number?
- * Are `readme.me` and `/inc/tpl/tpl.help.html` adapted?
- * Is the update-file prepared?
- * Checkout repository and run the following commands
+ * Are `readme.me` adapted?
 
+
+The following lines are deprecated:
 ```
 cd runalyze/
 rm -r tests/
